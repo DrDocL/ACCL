@@ -1,0 +1,10 @@
+{
+  "violated_version": {
+    "annotations": {
+      "content": {
+        "cr_1": false,
+        "cr_2": true
+      }
+    }
+  }
+}

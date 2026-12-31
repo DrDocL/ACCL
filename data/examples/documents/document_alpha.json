@@ -1,0 +1,9 @@
+{
+  "document_id": "alpha",
+  "background_type": "legal_contract",
+  "document_text": "Section 1. Obligation. Section 2. Exception. Section 3. Cross-reference.",
+  "edges": [["1", "2"], ["2", "3"], ["3", "4"], ["4", "5"], ["5", "6"]],
+  "rules": [
+    {"id": "sr_1", "type": "structure", "desc": "Maintain section hierarchy"}
+  ]
+}

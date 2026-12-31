@@ -1,0 +1,6 @@
+[runtime]
+manifest_dir = "data/manifests"
+report_dir = "outputs/reports"
+figure_dir = "outputs/figures"
+table_dir = "outputs/tables"
+cache_dir = "outputs/cache"

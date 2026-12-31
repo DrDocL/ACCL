@@ -1,0 +1,14 @@
+# Paths are relative to CLIMB_ROOT environment variable.
+# Set CLIMB_ROOT before running experiments, e.g.:
+#   export CLIMB_ROOT=/path/to/climb   (Linux)
+#   $env:CLIMB_ROOT='path/to/corpus'  (Windows PowerShell)
+[external]
+climb_root = "$CLIMB_ROOT"
+raw_data = "$CLIMB_ROOT/raw_data"
+processed_data = "$CLIMB_ROOT/processed_data"
+annotated_data = "$CLIMB_ROOT/annotated_data"
+generated_doc = "$CLIMB_ROOT/generated_doc"
+generated_data = "$CLIMB_ROOT/generated_data"
+
+[legacy]
+doc_gen_root = "$CLIMB_ROOT/../doc_gen"

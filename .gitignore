@@ -1,0 +1,27 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+outputs/
+models/
+data/external/
+
+# Plotting / figure generation (paper figures already in paper/Figure/experiment)
+src/accl/plotting/
+configs/plotting.toml
+scripts/reproduce_reported_figures.py
+
+# Project test suite (not distributed in public release)
+tests/
+
+# Paper figure/table data (excluded from public release)
+data/reported_results/
+
+# Development validation artifacts
+_validation/
+

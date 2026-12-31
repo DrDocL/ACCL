@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "ACCL reproducibility package"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Dong
+    given-names: He
+  - family-names: Zhao
+    given-names: Xiangguo
+  - family-names: Zhang
+    given-names: Zhe
+  - family-names: Song
+    given-names: Jie
+preferred-citation:
+  type: article
+  title: "Automatic Compliance Checking for Long Documents: Challenges and Visionary Pathways"
+  authors:
+    - family-names: Dong
+      given-names: He
+    - family-names: Zhao
+      given-names: Xiangguo
+    - family-names: Zhang
+      given-names: Zhe
+    - family-names: Song
+      given-names: Jie
+

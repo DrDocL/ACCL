@@ -1,0 +1,1609 @@
+{
+  "description": "Revision 1 repartition of the 200 original real files. Not the historical run manifest.",
+  "total_documents": 200,
+  "split_method": "group-blocked fixed quotas, document level, 70/15/15",
+  "seed": 42,
+  "documents": [
+    {
+      "document_id": "Chinese_Annual_001",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Annual_001"
+    },
+    {
+      "document_id": "Chinese_Annual_002",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_002"
+    },
+    {
+      "document_id": "Chinese_Annual_003",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_003"
+    },
+    {
+      "document_id": "Chinese_Annual_004",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_003"
+    },
+    {
+      "document_id": "Chinese_Annual_005",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Annual_005"
+    },
+    {
+      "document_id": "Chinese_Annual_006",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_006"
+    },
+    {
+      "document_id": "Chinese_Annual_007",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_007"
+    },
+    {
+      "document_id": "Chinese_Annual_008",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Annual_008"
+    },
+    {
+      "document_id": "Chinese_Annual_009",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Annual_009"
+    },
+    {
+      "document_id": "Chinese_Annual_010",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_010"
+    },
+    {
+      "document_id": "Chinese_Annual_011",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_011"
+    },
+    {
+      "document_id": "Chinese_Annual_012",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_012"
+    },
+    {
+      "document_id": "Chinese_Annual_013",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_013"
+    },
+    {
+      "document_id": "Chinese_Annual_014",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_014"
+    },
+    {
+      "document_id": "Chinese_Annual_015",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_015"
+    },
+    {
+      "document_id": "Chinese_Annual_016",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_016"
+    },
+    {
+      "document_id": "Chinese_Annual_017",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_017"
+    },
+    {
+      "document_id": "Chinese_Annual_018",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_018"
+    },
+    {
+      "document_id": "Chinese_Annual_019",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_019"
+    },
+    {
+      "document_id": "Chinese_Annual_020",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_019"
+    },
+    {
+      "document_id": "Chinese_Annual_021",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Annual_021"
+    },
+    {
+      "document_id": "Chinese_Annual_022",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_022"
+    },
+    {
+      "document_id": "Chinese_Annual_023",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Annual_023"
+    },
+    {
+      "document_id": "Chinese_Annual_024",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Annual_024"
+    },
+    {
+      "document_id": "Chinese_Annual_025",
+      "language": "Chinese",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Annual_025"
+    },
+    {
+      "document_id": "Chinese_Building_001",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Building_001"
+    },
+    {
+      "document_id": "Chinese_Building_002",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_002"
+    },
+    {
+      "document_id": "Chinese_Building_003",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Building_003"
+    },
+    {
+      "document_id": "Chinese_Building_004",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Building_004"
+    },
+    {
+      "document_id": "Chinese_Building_005",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_005"
+    },
+    {
+      "document_id": "Chinese_Building_006",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Building_006"
+    },
+    {
+      "document_id": "Chinese_Building_007",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_007"
+    },
+    {
+      "document_id": "Chinese_Building_008",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_008"
+    },
+    {
+      "document_id": "Chinese_Building_009",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_005"
+    },
+    {
+      "document_id": "Chinese_Building_010",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_005"
+    },
+    {
+      "document_id": "Chinese_Building_011",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Building_011"
+    },
+    {
+      "document_id": "Chinese_Building_012",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_012"
+    },
+    {
+      "document_id": "Chinese_Building_013",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_005"
+    },
+    {
+      "document_id": "Chinese_Building_014",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Building_014"
+    },
+    {
+      "document_id": "Chinese_Building_015",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_015"
+    },
+    {
+      "document_id": "Chinese_Building_016",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_016"
+    },
+    {
+      "document_id": "Chinese_Building_017",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_017"
+    },
+    {
+      "document_id": "Chinese_Building_018",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_018"
+    },
+    {
+      "document_id": "Chinese_Building_019",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Building_019"
+    },
+    {
+      "document_id": "Chinese_Building_020",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_020"
+    },
+    {
+      "document_id": "Chinese_Building_021",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_021"
+    },
+    {
+      "document_id": "Chinese_Building_022",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_022"
+    },
+    {
+      "document_id": "Chinese_Building_023",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_023"
+    },
+    {
+      "document_id": "Chinese_Building_024",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Building_024"
+    },
+    {
+      "document_id": "Chinese_Building_025",
+      "language": "Chinese",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Building_025"
+    },
+    {
+      "document_id": "Chinese_Legal_001",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_001"
+    },
+    {
+      "document_id": "Chinese_Legal_002",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_002"
+    },
+    {
+      "document_id": "Chinese_Legal_003",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Legal_003"
+    },
+    {
+      "document_id": "Chinese_Legal_004",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_004"
+    },
+    {
+      "document_id": "Chinese_Legal_005",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_005"
+    },
+    {
+      "document_id": "Chinese_Legal_006",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_006"
+    },
+    {
+      "document_id": "Chinese_Legal_007",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Legal_007"
+    },
+    {
+      "document_id": "Chinese_Legal_008",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_008"
+    },
+    {
+      "document_id": "Chinese_Legal_009",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_009"
+    },
+    {
+      "document_id": "Chinese_Legal_010",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Legal_010"
+    },
+    {
+      "document_id": "Chinese_Legal_011",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_011"
+    },
+    {
+      "document_id": "Chinese_Legal_012",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Legal_012"
+    },
+    {
+      "document_id": "Chinese_Legal_013",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_013"
+    },
+    {
+      "document_id": "Chinese_Legal_014",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_014"
+    },
+    {
+      "document_id": "Chinese_Legal_015",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_015"
+    },
+    {
+      "document_id": "Chinese_Legal_016",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_016"
+    },
+    {
+      "document_id": "Chinese_Legal_017",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_017"
+    },
+    {
+      "document_id": "Chinese_Legal_018",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Legal_018"
+    },
+    {
+      "document_id": "Chinese_Legal_019",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Legal_019"
+    },
+    {
+      "document_id": "Chinese_Legal_020",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Legal_020"
+    },
+    {
+      "document_id": "Chinese_Legal_021",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Legal_021"
+    },
+    {
+      "document_id": "Chinese_Legal_022",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_022"
+    },
+    {
+      "document_id": "Chinese_Legal_023",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_023"
+    },
+    {
+      "document_id": "Chinese_Legal_024",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_024"
+    },
+    {
+      "document_id": "Chinese_Legal_025",
+      "language": "Chinese",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Legal_025"
+    },
+    {
+      "document_id": "Chinese_Technical_001",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_001"
+    },
+    {
+      "document_id": "Chinese_Technical_002",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_002"
+    },
+    {
+      "document_id": "Chinese_Technical_003",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Technical_003"
+    },
+    {
+      "document_id": "Chinese_Technical_004",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_004"
+    },
+    {
+      "document_id": "Chinese_Technical_005",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_005"
+    },
+    {
+      "document_id": "Chinese_Technical_006",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Technical_006"
+    },
+    {
+      "document_id": "Chinese_Technical_007",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_007"
+    },
+    {
+      "document_id": "Chinese_Technical_008",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_008"
+    },
+    {
+      "document_id": "Chinese_Technical_009",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_009"
+    },
+    {
+      "document_id": "Chinese_Technical_010",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_010"
+    },
+    {
+      "document_id": "Chinese_Technical_011",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_011"
+    },
+    {
+      "document_id": "Chinese_Technical_012",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_012"
+    },
+    {
+      "document_id": "Chinese_Technical_013",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_013"
+    },
+    {
+      "document_id": "Chinese_Technical_014",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_014"
+    },
+    {
+      "document_id": "Chinese_Technical_015",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_015"
+    },
+    {
+      "document_id": "Chinese_Technical_016",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_016"
+    },
+    {
+      "document_id": "Chinese_Technical_017",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_017"
+    },
+    {
+      "document_id": "Chinese_Technical_018",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "Chinese_Technical_018"
+    },
+    {
+      "document_id": "Chinese_Technical_019",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_019"
+    },
+    {
+      "document_id": "Chinese_Technical_020",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_020"
+    },
+    {
+      "document_id": "Chinese_Technical_021",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Technical_021"
+    },
+    {
+      "document_id": "Chinese_Technical_022",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Technical_022"
+    },
+    {
+      "document_id": "Chinese_Technical_023",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Technical_023"
+    },
+    {
+      "document_id": "Chinese_Technical_024",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "Chinese_Technical_024"
+    },
+    {
+      "document_id": "Chinese_Technical_025",
+      "language": "Chinese",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "Chinese_Technical_025"
+    },
+    {
+      "document_id": "English_Annual_001",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_001"
+    },
+    {
+      "document_id": "English_Annual_002",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_002"
+    },
+    {
+      "document_id": "English_Annual_003",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_003"
+    },
+    {
+      "document_id": "English_Annual_004",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_004"
+    },
+    {
+      "document_id": "English_Annual_005",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_005"
+    },
+    {
+      "document_id": "English_Annual_006",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_006"
+    },
+    {
+      "document_id": "English_Annual_007",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Annual_007"
+    },
+    {
+      "document_id": "English_Annual_008",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_008"
+    },
+    {
+      "document_id": "English_Annual_009",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_009"
+    },
+    {
+      "document_id": "English_Annual_010",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_010"
+    },
+    {
+      "document_id": "English_Annual_011",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Annual_011"
+    },
+    {
+      "document_id": "English_Annual_012",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_012"
+    },
+    {
+      "document_id": "English_Annual_013",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Annual_013"
+    },
+    {
+      "document_id": "English_Annual_014",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_014"
+    },
+    {
+      "document_id": "English_Annual_015",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Annual_015"
+    },
+    {
+      "document_id": "English_Annual_016",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Annual_016"
+    },
+    {
+      "document_id": "English_Annual_017",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_017"
+    },
+    {
+      "document_id": "English_Annual_018",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_018"
+    },
+    {
+      "document_id": "English_Annual_019",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Annual_019"
+    },
+    {
+      "document_id": "English_Annual_020",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_020"
+    },
+    {
+      "document_id": "English_Annual_021",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_021"
+    },
+    {
+      "document_id": "English_Annual_022",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_022"
+    },
+    {
+      "document_id": "English_Annual_023",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Annual_023"
+    },
+    {
+      "document_id": "English_Annual_024",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Annual_024"
+    },
+    {
+      "document_id": "English_Annual_025",
+      "language": "English",
+      "domain": "Annual",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Annual_025"
+    },
+    {
+      "document_id": "English_Building_001",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Building_001"
+    },
+    {
+      "document_id": "English_Building_002",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_002"
+    },
+    {
+      "document_id": "English_Building_003",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Building_003"
+    },
+    {
+      "document_id": "English_Building_004",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Building_004"
+    },
+    {
+      "document_id": "English_Building_005",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Building_005"
+    },
+    {
+      "document_id": "English_Building_006",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Building_006"
+    },
+    {
+      "document_id": "English_Building_007",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Building_007"
+    },
+    {
+      "document_id": "English_Building_008",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_008"
+    },
+    {
+      "document_id": "English_Building_009",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_009"
+    },
+    {
+      "document_id": "English_Building_010",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_010"
+    },
+    {
+      "document_id": "English_Building_011",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_011"
+    },
+    {
+      "document_id": "English_Building_012",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_012"
+    },
+    {
+      "document_id": "English_Building_013",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Building_013"
+    },
+    {
+      "document_id": "English_Building_014",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_015",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_016",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_017",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_018",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_019",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_020",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_021",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_022",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_014"
+    },
+    {
+      "document_id": "English_Building_023",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_023"
+    },
+    {
+      "document_id": "English_Building_024",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_024"
+    },
+    {
+      "document_id": "English_Building_025",
+      "language": "English",
+      "domain": "Building",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Building_025"
+    },
+    {
+      "document_id": "English_Legal_001",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Legal_001"
+    },
+    {
+      "document_id": "English_Legal_002",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_002"
+    },
+    {
+      "document_id": "English_Legal_003",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_002"
+    },
+    {
+      "document_id": "English_Legal_004",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Legal_004"
+    },
+    {
+      "document_id": "English_Legal_005",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_005"
+    },
+    {
+      "document_id": "English_Legal_006",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_006"
+    },
+    {
+      "document_id": "English_Legal_007",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_007"
+    },
+    {
+      "document_id": "English_Legal_008",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_006"
+    },
+    {
+      "document_id": "English_Legal_009",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Legal_009"
+    },
+    {
+      "document_id": "English_Legal_010",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_010"
+    },
+    {
+      "document_id": "English_Legal_011",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_011"
+    },
+    {
+      "document_id": "English_Legal_012",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_012"
+    },
+    {
+      "document_id": "English_Legal_013",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_007"
+    },
+    {
+      "document_id": "English_Legal_014",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_014"
+    },
+    {
+      "document_id": "English_Legal_015",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Legal_015"
+    },
+    {
+      "document_id": "English_Legal_016",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Legal_015"
+    },
+    {
+      "document_id": "English_Legal_017",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Legal_017"
+    },
+    {
+      "document_id": "English_Legal_018",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_018"
+    },
+    {
+      "document_id": "English_Legal_019",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_020",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_021",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_022",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_023",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_024",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Legal_019"
+    },
+    {
+      "document_id": "English_Legal_025",
+      "language": "English",
+      "domain": "Legal",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Legal_025"
+    },
+    {
+      "document_id": "English_Technical_001",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_001"
+    },
+    {
+      "document_id": "English_Technical_002",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Technical_002"
+    },
+    {
+      "document_id": "English_Technical_003",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_003"
+    },
+    {
+      "document_id": "English_Technical_004",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Technical_004"
+    },
+    {
+      "document_id": "English_Technical_005",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_005"
+    },
+    {
+      "document_id": "English_Technical_006",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_006"
+    },
+    {
+      "document_id": "English_Technical_007",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_007"
+    },
+    {
+      "document_id": "English_Technical_008",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Technical_008"
+    },
+    {
+      "document_id": "English_Technical_009",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_003"
+    },
+    {
+      "document_id": "English_Technical_010",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_010"
+    },
+    {
+      "document_id": "English_Technical_011",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_011"
+    },
+    {
+      "document_id": "English_Technical_012",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_012"
+    },
+    {
+      "document_id": "English_Technical_013",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_013"
+    },
+    {
+      "document_id": "English_Technical_014",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_014"
+    },
+    {
+      "document_id": "English_Technical_015",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_015"
+    },
+    {
+      "document_id": "English_Technical_016",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Technical_016"
+    },
+    {
+      "document_id": "English_Technical_017",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_017"
+    },
+    {
+      "document_id": "English_Technical_018",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Technical_018"
+    },
+    {
+      "document_id": "English_Technical_019",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Technical_019"
+    },
+    {
+      "document_id": "English_Technical_020",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_020"
+    },
+    {
+      "document_id": "English_Technical_021",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "val",
+      "group_id": "English_Technical_021"
+    },
+    {
+      "document_id": "English_Technical_022",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "test",
+      "group_id": "English_Technical_022"
+    },
+    {
+      "document_id": "English_Technical_023",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_023"
+    },
+    {
+      "document_id": "English_Technical_024",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_024"
+    },
+    {
+      "document_id": "English_Technical_025",
+      "language": "English",
+      "domain": "Technical",
+      "source_type": "real",
+      "partition": "train",
+      "group_id": "English_Technical_025"
+    }
+  ],
+  "version": "revision1-real200-v1"
+}

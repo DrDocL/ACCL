@@ -1,0 +1,1 @@
+ManifestEntry = dict

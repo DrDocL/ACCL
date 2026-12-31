@@ -1,0 +1,51 @@
+[project]
+name = "accl"
+version = "1.0.0"
+description = "Reproducibility package for Automatic Compliance Checking for Long Documents"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+authors = [
+  {name = "He Dong"},
+  {name = "Xiangguo Zhao"},
+  {name = "Zhe Zhang"},
+  {name = "Jie Song"},
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.1,<4",
+  "requests>=2.31,<3",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8,<4"]
+neural = [
+  "scikit-learn>=1.4,<2",
+  "sentence-transformers>=3,<6",
+]
+preprocessing = [
+  "pdfplumber",
+  "PyMuPDF",
+  "pdf2image",
+  "pytesseract",
+  "tqdm",
+]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+accl = "accl.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+

@@ -1,0 +1,2 @@
+{"id": "cr_1", "type": "content", "desc": "If section 1 and section 6 both apply, mark non-compliant.", "is_composite": true, "evidence_nodes": ["1", "3", "6"]}
+{"id": "cr_2", "type": "content", "desc": "If section 2 and section 4 align, mark compliant.", "is_composite": true, "evidence_nodes": ["2", "4"]}
